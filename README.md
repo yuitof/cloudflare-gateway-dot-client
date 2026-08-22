@@ -2,6 +2,8 @@
 
 > [!IMPORTANT]
 > **This project is no longer maintained.** I have decided to pursue a different approach, so there will be no further development, bug fixes, or support for this repository. The existing code and documentation will remain available for reference, and anyone interested is welcome to fork the project.
+>
+> My replacement approach is [k8s-unbound](https://github.com/yuitof/k8s-unbound), which runs Unbound in Kubernetes and can forward DNS queries to Cloudflare Zero Trust Gateway.
 
 Gateway DNS is a small SwiftUI app for installing a system-wide Cloudflare Gateway DNS-over-TLS configuration on macOS and iOS. It uses Apple's [built-in encrypted DNS settings](https://developer.apple.com/documentation/networkextension/dns-settings) through `NEDNSSettingsManager` and `NEDNSOverTLSSettings`; it does not run a local DNS proxy or implement TLS itself.
 
